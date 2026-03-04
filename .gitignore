@@ -1,0 +1,5 @@
+.env
+outputs/llm_cache.json
+data/raw_corpus/emails.csv
+__pycache__/
+*.pyc

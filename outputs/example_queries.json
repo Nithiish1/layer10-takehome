@@ -1,0 +1,53 @@
+{
+  "queries": [
+    {
+      "description": "Find all REQUEST claims",
+      "function": "get_claims_by_type",
+      "arguments": {
+        "claim_type": "REQUEST"
+      }
+    },
+    {
+      "description": "Find all FACT claims",
+      "function": "get_claims_by_type",
+      "arguments": {
+        "claim_type": "FACT"
+      }
+    },
+    {
+      "description": "Find claims made by Sara Shackleton",
+      "function": "get_claims_by_subject",
+      "arguments": {
+        "subject": "sara shackleton"
+      }
+    },
+    {
+      "description": "Search for claims about travel",
+      "function": "get_claims_by_object_keyword",
+      "arguments": {
+        "keyword": "travel"
+      }
+    },
+    {
+      "description": "Search for claims about credit derivatives",
+      "function": "get_claims_by_object_keyword",
+      "arguments": {
+        "keyword": "credit"
+      }
+    },
+    {
+      "description": "Timeline of events for Sara Shackleton",
+      "function": "get_timeline_for_person",
+      "arguments": {
+        "subject": "sara shackleton"
+      }
+    },
+    {
+      "description": "Find recipients of emails sent by Phillip Allen",
+      "function": "get_sent_recipients",
+      "arguments": {
+        "sender_email": "phillip.allen@enron.com"
+      }
+    }
+  ]
+}

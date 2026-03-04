@@ -1,0 +1,142 @@
+{
+    "entities": [
+        {
+            "type": "Email",
+            "id": "email_427616"
+        },
+        {
+            "type": "Person",
+            "id": "sara shackleton on 08/28/2000 06:53 pm"
+        },
+        {
+            "type": "Person",
+            "id": "william s bradford/hou/ect@ect"
+        }
+    ],
+    "claims": [
+        {
+            "type": "SENT",
+            "subject": "Sara Shackleton on 08/28/2000 06:53 PM",
+            "object": "email_427616",
+            "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+            "evidence": [
+                {
+                    "email_id": 427616,
+                    "excerpt": "From: Sara Shackleton on 08/28/2000 06:53 PM",
+                    "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)"
+                }
+            ]
+        },
+        {
+            "type": "RECEIVED",
+            "subject": "William S Bradford/HOU/ECT@ECT",
+            "object": "email_427616",
+            "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+            "evidence": [
+                {
+                    "email_id": 427616,
+                    "excerpt": "To: William S Bradford/HOU/ECT@ECT",
+                    "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)"
+                }
+            ]
+        },
+        {
+            "type": "FACT",
+            "subject": "Sara Shackleton on 08/28/2000 06:53 PM",
+            "object": "Sara discussed EnronCredit.com Ltd operations with Jeff Kinneman.",
+            "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+            "evidence": [
+                {
+                    "email_id": 427616,
+                    "excerpt": "I also spoke with Jeff about how \nEnronCredit.com Ltd. was going to work",
+                    "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+                    "confidence": 1.0
+                }
+            ]
+        },
+        {
+            "type": "REQUEST",
+            "subject": "Sara Shackleton on 08/28/2000 06:53 PM",
+            "object": "Sara requested an update regarding Jeff's credit positions.",
+            "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+            "evidence": [
+                {
+                    "email_id": 427616,
+                    "excerpt": "I'd appreciate an update.",
+                    "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+                    "confidence": 1.0
+                }
+            ]
+        },
+        {
+            "type": "REQUEST",
+            "subject": "Sara Shackleton on 08/28/2000 06:53 PM",
+            "object": "Contact Paul Radous or Bill Bradford for U.S. credit derivatives.",
+            "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+            "evidence": [
+                {
+                    "email_id": 427616,
+                    "excerpt": "Please contact either Paul Radous or me on credit derivatives in the U.S.",
+                    "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+                    "confidence": 1.0
+                }
+            ]
+        },
+        {
+            "type": "FACT",
+            "subject": "Sara Shackleton on 08/28/2000 06:53 PM",
+            "object": "Rod Nelson is the lead credit support for EnronCredit.com.",
+            "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+            "evidence": [
+                {
+                    "email_id": 427616,
+                    "excerpt": "Rod Nelson is the lead credit support for EnronCredit.com",
+                    "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+                    "confidence": 1.0
+                }
+            ]
+        },
+        {
+            "type": "COMMITMENT",
+            "subject": "Sara Shackleton on 08/28/2000 06:53 PM",
+            "object": "Bill will meet with Jeff Kinneman to discuss business credit support.",
+            "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+            "evidence": [
+                {
+                    "email_id": 427616,
+                    "excerpt": "I am having lunch with Jeff Kinneman on Thursday to discuss among other \nthings Credit support for his business.",
+                    "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+                    "confidence": 1.0
+                }
+            ]
+        },
+        {
+            "type": "OTHER",
+            "subject": "Sara Shackleton on 08/28/2000 06:53 PM",
+            "object": "Bill expressed concern regarding collateral provision without Treasury's approval.",
+            "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+            "evidence": [
+                {
+                    "email_id": 427616,
+                    "excerpt": "It does concern me that we would offer to provide collateral DLJ without \nTreasury's approval.",
+                    "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+                    "confidence": 0.95
+                }
+            ]
+        },
+        {
+            "type": "FACT",
+            "subject": "Sara Shackleton on 08/28/2000 06:53 PM",
+            "object": "Houston trades are booked under the names ECT Investments, Inc. or ENA.",
+            "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+            "evidence": [
+                {
+                    "email_id": 427616,
+                    "excerpt": "The trades originating in \nHouston are coming from Jeff Kinneman's bond/debt traders but are booked in \nthe name of ECT Investments, Inc. or ENA.",
+                    "timestamp": "Tue, 29 Aug 2000 01:26:00 -0700 (PDT)",
+                    "confidence": 1.0
+                }
+            ]
+        }
+    ]
+}
